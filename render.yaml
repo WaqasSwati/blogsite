@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: blogsite
+    runtime: python
+    buildCommand: pip install -r requirements.txt && python manage.py collectstatic --noinput
+    startCommand: gunicorn blogsite.wsgi:application
+    envVars:
+      - key: DEBUG
+        value: "False"
+      - key: ALLOWED_HOSTS
+        value: blogsite-hw8z.onrender.com
+      - key: ALLOWED_HOSTS
+        value: blogsite-hw8z.onrender.com
+      - key: SECRET_KEY
+        value: q1w2e3r4t5y6u7i8o9p0
+      - key: DATABASE_URL
+        value: postgresql://waqas1swati:wneSk7nWBjePBmZpRhCcybs7GGxbtSH3@dpg-d81e6nbtqb8s738bigjg-a/blogsite_pea2
+      - key: GROQ_API_KEY
+        value: sk_RtVpfoU88Et9LLg6pnBqWGdyb3FY5r0I8V2zAvSr2jBDhga10Yzg
+      - key: GROQ_MODEL
+        value: llama-3.3-70b-versatile
+        
