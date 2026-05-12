@@ -1,0 +1,47 @@
+# ── Python bytecode ──────────────────────────────────────────
+# Python compiles .py files into .pyc bytecode files for speed.
+# These are machine-generated and change constantly — they
+# should never be in version control.
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ── Virtual environment ───────────────────────────────────────
+# Your venv/ folder contains thousands of files (all your
+# installed packages). Render installs its own packages from
+# requirements.txt. You should never commit venv/ to Git.
+# It would bloat your repository massively and serve no purpose.
+venv/
+env/
+.env/
+
+# ── SECRETS — The Most Critical Entry ────────────────────────
+# Your .env file contains your SECRET_KEY, GROQ_API_KEY, and
+# potentially database passwords. If this file ever appears
+# in your Git history — even in a commit you later deleted —
+# you must consider those secrets permanently compromised and
+# rotate them immediately. GitHub scans for exposed secrets
+# and so do malicious bots. This single line prevents all of that.
+.env
+
+# ── Local database ────────────────────────────────────────────
+# Your SQLite database is local development data. Production
+# uses PostgreSQL. There is no reason to commit this file.
+# It changes with every operation and would cause constant
+# merge conflicts in a team.
+db.sqlite3
+
+# ── Generated static files ───────────────────────────────────
+# collectstatic generates this folder. It's entirely derived
+# from source files already in your repo. Committing it would
+# be redundant and wasteful.
+staticfiles/
+
+# ── Operating system files ───────────────────────────────────
+.DS_Store        # macOS folder metadata
+Thumbs.db        # Windows thumbnail cache
+
+# ── IDE and editor files ─────────────────────────────────────
+.vscode/
+.idea/
+*.swp            # Vim swap files
